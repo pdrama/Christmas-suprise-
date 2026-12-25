@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Merry Christmas ❤️</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  color: white;
+  text-align: center;
+  background: linear-gradient(160deg, #071d16, #12452c, #650e20);
+  overflow-x: hidden;
+}
+
+.snow {
+  position: fixed;
+  top: -20px;
+  color: white;
+  animation: fall linear infinite;
+  pointer-events: none;
+  z-index: 2;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh);
+  }
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+
+.card {
+  max-width: 440px;
+  width: 100%;
+  padding: 35px 22px;
+  border: 1px solid #e7c56b;
+  border-radius: 25px;
+  background: rgba(0, 0, 0, 0.42);
+  box-shadow: 0 0 35px rgba(255, 215, 100, 0.2);
+}
+
+h1 {
+  color: #ffdf83;
+  font-size: 38px;
+  margin-bottom: 10px;
+  text-shadow: 0 0 15px gold;
+}
+
+.tree {
+  font-size: 75px;
+  margin: 15px;
+}
+
+p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.gold {
+  color: #ffdf83;
+}
+
+button {
+  background: linear-gradient(45deg, #b5122c, #edc45f);
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-size: 16px;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(0.96);
+}
+
+#surprise {
+  display: none;
+  margin-top: 22px;
+  color: #ffe9a8;
+  animation: appear 1s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+footer {
+  margin-top: 25px;
+  color: #e7c56b;
+  font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <div class="card">
+
+    <div class="tree">🎄</div>
+
+    <h1>Merry Christmas!</h1>
+
+    <h2 class="gold">To My Amazing Friend ❤️</h2>
+
+    <p>
+      May your Christmas be filled with happiness,
+      laughter, love and unforgettable memories.
+    </p>
+
+    <p>
+      May every little wish in your heart come true,
+      and may the coming year bring you beautiful
+      opportunities and endless blessings.
+    </p>
+
+    <p class="gold">
+      You deserve the best Christmas ever! 🎁
+    </p>
+
+    <button onclick="showSurprise()">
+      🎁 Open Your Christmas Surprise
+    </button>
+
+    <div id="surprise">
+      <h2>✨ A Special Wish ✨</h2>
+      <p>
+        No matter what happens, never stop smiling,
+        dreaming and believing in yourself.
+        Thank you for being an amazing friend.
+      </p>
+      <h2>❤️ Merry Christmas! ❤️</h2>
+    </div>
+
+    <footer>
+      Made with ❤️ especially for you.
+    </footer>
+
+  </div>
+</div>
+
+<script>
+function showSurprise() {
+  document.getElementById("surprise").style.display = "block";
+}
+
+for (let i = 0; i < 45; i++) {
+  let snow = document.createElement("div");
+  snow.className = "snow";
+  snow.innerHTML = "❄";
+  snow.style.left = Math.random() * 100 + "vw";
+  snow.style.animationDuration = (4 + Math.random() * 7) + "s";
+  snow.style.animationDelay = Math.random() * 5 + "s";
+  snow.style.fontSize = (10 + Math.random() * 15) + "px";
+  document.body.appendChild(snow);
+}
+</script>
+
+</body>
+</html>
